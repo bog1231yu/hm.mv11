@@ -1,0 +1,1 @@
+Hello there! This random text file contains several words, vowels, and letters used for testing the analyzer.

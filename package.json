@@ -1,0 +1,17 @@
+{
+  "name": "hm11-project",
+  "version": "1.0.0",
+  "description": "Homework: users, phone, car, and text analysis scripts",
+  "main": "doAll.js",
+  "scripts": {
+    "start": "node doAll.js",
+    "fetch-users": "node doAll.js users",
+    "analyze": "node doAll.js analyze"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-fetch": "2.6.7",
+    "yargs": "17.7.2"
+  }
+}
